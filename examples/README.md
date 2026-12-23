@@ -1,3 +1,5 @@
+> This repository is no longer updated. For current work, see [coding-agent-toolkit](https://github.com/stefan-jansen/coding-agent-toolkit), a workflow for Claude Code and Codex, and [ml4t/skills](https://github.com/ml4t/skills), 61 skills for machine learning and trading research.
+
 # Domain Adaptation: Claude Code Beyond Software
 
 **Key Differentiator**: The toolkit extends Claude Code beyond software development to specialized domains like quantitative finance and professional writing.

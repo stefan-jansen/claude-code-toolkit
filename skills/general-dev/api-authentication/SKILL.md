@@ -3,6 +3,8 @@ name: api-authentication
 description: API authentication patterns including JWT, OAuth 2.0, API keys, and session-based auth. Covers token generation, validation, refresh strategies, security best practices, and when to use each pattern. Use when implementing API authentication, choosing auth strategy, securing endpoints, or debugging auth issues. Prevents common vulnerabilities like token theft, replay attacks, and insecure storage.
 ---
 
+> This repository is no longer updated. For current work, see [coding-agent-toolkit](https://github.com/stefan-jansen/coding-agent-toolkit), a workflow for Claude Code and Codex, and [ml4t/skills](https://github.com/ml4t/skills), 61 skills for machine learning and trading research.
+
 # API Authentication Patterns
 
 Comprehensive guide to implementing secure API authentication including JWT, OAuth 2.0, API keys, and session-based patterns. Covers when to use each approach, security best practices, and common vulnerabilities to avoid.

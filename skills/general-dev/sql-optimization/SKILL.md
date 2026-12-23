@@ -3,6 +3,8 @@ name: sql-optimization
 description: SQL query optimization patterns including EXPLAIN plan analysis, index strategies, query rewriting, and N+1 query prevention. Use when optimizing slow database queries, analyzing query performance, designing indexes, or debugging database bottlenecks. Works with PostgreSQL, MySQL, SQLite, and other SQL databases. Typical improvements: 10x-1000x query speedup.
 ---
 
+> This repository is no longer updated. For current work, see [coding-agent-toolkit](https://github.com/stefan-jansen/coding-agent-toolkit), a workflow for Claude Code and Codex, and [ml4t/skills](https://github.com/ml4t/skills), 61 skills for machine learning and trading research.
+
 # SQL Query Optimization Patterns
 
 Comprehensive guide to optimizing SQL queries for performance, including EXPLAIN plan analysis, index design strategies, query rewriting patterns, and N+1 query detection. Works across PostgreSQL, MySQL, and SQLite.

@@ -3,6 +3,8 @@ name: huggingface-transformers
 description: Hugging Face Transformers best practices including model loading, tokenization, fine-tuning workflows, and inference optimization. Use when working with transformer models, fine-tuning LLMs, implementing NLP tasks, or optimizing transformer inference.
 ---
 
+> This repository is no longer updated. For maintained skills, see [ml4t/skills](https://github.com/ml4t/skills), 61 skills for machine learning and trading research, and [coding-agent-toolkit](https://github.com/stefan-jansen/coding-agent-toolkit), a workflow for Claude Code and Codex.
+
 # Hugging Face Transformers Best Practices
 
 Comprehensive guide to using the Hugging Face Transformers library including model loading, tokenization, fine-tuning workflows, pipeline usage, custom datasets, and deployment optimization.
