@@ -3,6 +3,8 @@ name: rag-implementation
 description: Comprehensive guide to implementing RAG systems including vector database selection, chunking strategies, embedding models, and retrieval optimization. Use when building RAG systems, implementing semantic search, optimizing retrieval quality, or debugging RAG performance issues.
 ---
 
+> This repository is no longer updated. For maintained skills, see [ml4t/skills](https://github.com/ml4t/skills), 61 skills for machine learning and trading research, and [coding-agent-toolkit](https://github.com/stefan-jansen/coding-agent-toolkit), a workflow for Claude Code and Codex.
+
 # RAG Implementation Patterns
 
 Comprehensive guide to implementing Retrieval-Augmented Generation (RAG) systems including vector database selection, chunking strategies, embedding models, retrieval optimization, and production deployment patterns.

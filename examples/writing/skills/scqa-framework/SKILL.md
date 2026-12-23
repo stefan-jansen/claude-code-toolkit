@@ -5,6 +5,8 @@ foundation: McKinsey SCQA framework (derived from pyramid principle)
 use_case: Opening hooks, persuasive narratives, problem-solution content
 ---
 
+> This repository is no longer updated. For current work, see [coding-agent-toolkit](https://github.com/stefan-jansen/coding-agent-toolkit), a workflow for Claude Code and Codex, and [ml4t/skills](https://github.com/ml4t/skills), 61 skills for machine learning and trading research.
+
 # SCQA Framework Skill
 
 **Foundation**: McKinsey's SCQA (Situation-Complication-Question-Answer) framework, derived from Barbara Minto's pyramid principle

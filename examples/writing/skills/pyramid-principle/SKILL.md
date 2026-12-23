@@ -5,6 +5,8 @@ foundation: Barbara Minto's Pyramid Principle
 use_case: Outlines, business communication, structured explanations
 ---
 
+> This repository is no longer updated. For current work, see [coding-agent-toolkit](https://github.com/stefan-jansen/coding-agent-toolkit), a workflow for Claude Code and Codex, and [ml4t/skills](https://github.com/ml4t/skills), 61 skills for machine learning and trading research.
+
 # Pyramid Principle Skill
 
 **Foundation**: Barbara Minto's pyramid principle for clear, logical communication

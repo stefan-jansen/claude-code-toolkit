@@ -1,23 +1,37 @@
-> ⚠️ **This repo has been superseded.**
->
-> The single-agent, Claude-Code-only patterns here have been rewritten as
-> **[coding-agent-toolkit](https://github.com/stefan-jansen/coding-agent-toolkit)** —
-> a cross-agent workflow layer that runs on both **Claude Code** and **OpenAI Codex**,
-> with the same skills accessible as slash commands on either host.
->
-> The successor covers:
-> - `align → plan → plan-issues → next-issue → ship` — an explicit
->   spec-first workflow with GitHub milestones + issues as the durable plan trail.
-> - `handoff` / `continue` — cold-startable session transitions written to disk,
->   so either agent can resume any prior session.
-> - Optional continuous review via [roborev](https://roborev.io).
->
-> This repo remains available for reference but will not receive further updates.
-> New work should target the successor.
+# Claude Code Toolkit
+
+This repository is no longer updated. These three have replaced it:
+
+| If you want to | Use |
+|---|---|
+| Take work from a rough idea to a merged pull request, in Claude Code or OpenAI Codex | [coding-agent-toolkit](https://github.com/stefan-jansen/coding-agent-toolkit) |
+| See which of your running agent sessions is waiting for an answer | [agent-widget](https://github.com/stefan-jansen/coding-agent-toolkit/tree/main/agent-widget), part of the same toolkit |
+| Give your agent skills for machine learning and trading research | [ml4t/skills](https://github.com/ml4t/skills), 61 skills in plain Markdown |
+
+## The current toolkit
+
+[coding-agent-toolkit](https://github.com/stefan-jansen/coding-agent-toolkit) turns a request into a specification you approve, then into GitHub issues, and then into one tested pull request per issue. Plans and session notes are files in your project, so Claude Code and Codex can each continue what the other started.
+
+```bash
+git clone https://github.com/stefan-jansen/coding-agent-toolkit.git
+cd coding-agent-toolkit && ./install.sh
+```
+
+## A list of the sessions that wait for you
+
+[agent-widget](https://github.com/stefan-jansen/coding-agent-toolkit/tree/main/agent-widget) is a small floating window for Linux and macOS. It lists the Claude Code and Codex sessions that need you, with the question each one asks. Click a row to open that session. It needs your sessions to run in tmux.
+
+[![The agent widget lists three waiting sessions, one of them blocked on a permission prompt](https://raw.githubusercontent.com/stefan-jansen/coding-agent-toolkit/main/agent-widget/screenshot.png)](https://github.com/stefan-jansen/coding-agent-toolkit/tree/main/agent-widget)
+
+## Skills for machine learning and trading
+
+[ml4t/skills](https://github.com/ml4t/skills) covers mistakes that make quantitative research results wrong, such as data leakage, stale joins and unrealistic trading costs. Each skill shows a wrong version, a correct version and what to check. They work with any agent that reads `SKILL.md` files.
 
 ---
 
-# Claude Code Toolkit
+# Original README (v1.1.0)
+
+The rest of this page describes the old toolkit as it was. It was written for Claude Code only, and its installation steps are no longer maintained.
 
 **Production-tested commands, skills, and patterns for Claude Code**
 
@@ -1160,14 +1174,14 @@ mcp__serena__find_symbol()
 
 ### Changelog
 
-**v1.1.0** (2025-01-13)
+**v1.1.0** (2025-12-13)
 - **Token efficiency**: Development commands compressed 79% (29KB → 6KB)
 - **New skill**: `project-setup` in system plugin for on-demand setup (~97% token savings vs always-loaded)
 - **Documentation**: Added "Relationship to Claude's Built-in Plan Mode" explaining how workflow complements native features
 - **Documentation**: Added "The Value of Transitions" explaining long-term benefits of session handoffs
 - **Cleanup**: Simplified transition/continue.md (removed bloat)
 
-**v1.0.0** (2024-12)
+**v1.0.0** (2025-12-02)
 - Initial public release with 6 core plugins, 28 commands, 5 agents
 
 ---
